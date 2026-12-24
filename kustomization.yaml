@@ -5,3 +5,5 @@ resources:
   - file2
   - file3
   - file4
+  - 71-worker-ssh-motd.yaml
+  - 71-master-ssh-motd.yaml
