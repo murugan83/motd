@@ -1,18 +1,17 @@
 apiVersion: machineconfiguration.openshift.io/v1
 kind: MachineConfig
 metadata:
-  name: 71-worker-ssh-motd.yaml
+  name: 71-master-ssh-motd
   labels:
-    machineconfiguration.openshift.io/role: worker 
+    machineconfiguration.openshift.io/role: master
 spec:
   config:
     ignition:
-      version: 3.2.0
+      version: 3.4.0
     storage:
       files:
       - path: /etc/motd
         mode: 0444
-        filesystem: root
         overwrite: true
         contents:
-          source: data:text/plan;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQG1hc3RlciMjIyMjIyMjIyMjIyMjIyMjIyMjIwo=
+          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQG1hc3RlciMjIyMjIyMjIyMjIyMjIyMjIyMjIwo=
