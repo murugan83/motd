@@ -15,4 +15,4 @@ spec:
         overwrite: true
         filesystem: root
         contents:
-          source: data:text/plan;charset=utf-8,base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAbWFzdGVyIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjCg==
+          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAbWFzdGVyIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjCg==
