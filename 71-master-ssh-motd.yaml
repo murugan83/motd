@@ -12,5 +12,7 @@ spec:
       files:
       - path: /etc/motd
         mode: 0444
+        overwrite: true
+        filesystem: root
         contents:
-          source: data:text/plain;charset=utf-8;base64,
+          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBATU9UVFRUVFRUVFRUVFRUVFRUVFRUREREREREREREREREIyMjIyMjIyMjIyMK
