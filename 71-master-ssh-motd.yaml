@@ -3,16 +3,16 @@ kind: MachineConfig
 metadata:
   name: 71-master-ssh-motd.yaml
   labels:
-    machineconfiguration.openshift.io/role: master 
+    machineconfiguration.openshift.io/role: master
 spec:
   config:
     ignition:
       version: 3.2.0
     storage:
       files:
-      - path: /etc/motd
+      - path: /etc/etcd
         mode: 0444
-        overwrite: true
         filesystem: root
+        existing: true
         contents:
-          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBATU9UVFRUVFRUVFRUVFRUVFRUVFRUREREREREREREREREIyMjIyMjIyMjIyMK
+          source: data:text/plain;charset=utf-8;base64,QEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQG11cnVnYW4kJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQK
